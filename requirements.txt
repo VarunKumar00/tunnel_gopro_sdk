@@ -1,0 +1,4 @@
+open-gopro
+httpx
+tenacity
+pydantic
