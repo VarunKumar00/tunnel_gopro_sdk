@@ -1,0 +1,21 @@
+# Python
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+# Media / captures
+captures/
+*.mp4
+*.mov
+*.jpg
+*.jpeg
+*.png
+
+# Build / misc
+build/
+dist/
+*.log
+.vscode/
+.idea/
+.DS_Store
